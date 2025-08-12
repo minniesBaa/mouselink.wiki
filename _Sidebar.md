@@ -1,0 +1,1 @@
+Mouselink needs contributors! Look at the [mouselink project](https://github.com/minniesBaa/mouselink/projects) or [mouselink issues](https://github.com/minniesBaa/mouselink/issues) and find something to work on! Submit a pull request and we will review and merge your changes!
