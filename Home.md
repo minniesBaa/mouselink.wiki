@@ -24,6 +24,8 @@ p.on_read(on_got_data)
 
 p.run()
 ```
+
+#### the below information will be updated and completely redone soon, would reccomend waiting until mouselink 2.0.0
 Now, to connect it to Scratch, you need to download a SB3 or SPRITE3 file. Here is a [Quickstart SB3](https://github.com/minniesBaa/mouselink/raw/refs/heads/main/sb3/ev3_v1.0.2_quickstart.sb3), which has a sample project inside. Otherwise, look inside the [project file folder](https://github.com/minniesBaa/mouselink/tree/main/sb3), and follow the pattern below to find one for you.
 ```
 DEVICE_VERSION_TYPE_LISTENERTYPE
